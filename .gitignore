@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+eggs/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# TensorFlow / ML
+*.h5
+*.pb
+saved_model/
+logs/
+checkpoints/
+*.ckpt*
+
+# Data
+data/
+*.tar.gz
+*.zip
+
+# Results (keep structure, ignore generated files)
+results/*.png
+results/*.csv
+
+# Misc
+*.log
+.env
